@@ -56,12 +56,12 @@
     "decimal.js": "10.6.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.3",
-    "@types/node": "26.6.5",
-    "@vitest/coverage-v8": "5.0.5",
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
     "tsup": "9.0.0",
-    "typescript": "7.0.2",
-    "vitest": "5.0.5"
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   },
   "devEngines": {
     "runtime": {
