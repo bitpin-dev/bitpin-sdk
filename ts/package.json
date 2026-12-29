@@ -52,7 +52,7 @@
     "test:live": "vitest run -c vitest.live.config.ts"
   },
   "dependencies": {
-    "centrifuge": "5.8.0",
+    "centrifuge": "5.9.0",
     "decimal.js": "10.6.0"
   },
   "devDependencies": {
